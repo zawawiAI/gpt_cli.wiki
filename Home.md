@@ -1,3 +1,5 @@
+![](https://drive.google.com/file/d/1MLMSw5WP4hhJSQJgHojspoCjKakkbAOs/view?usp=share_link)
+
 Welcome to the chatgpt_linuxterminal wiki!
 
 
