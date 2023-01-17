@@ -1,5 +1,5 @@
 
-Welcome to the chatgpt_linuxterminal wiki!
+Welcome to the chatgpt_cli wiki!
 
 
 This code snippet demonstrates how to use the OpenAI API client to generate a response from the text-davinci-003 model.
